@@ -1,0 +1,41 @@
+:root {
+  --color-primary: #495E57;
+  --color-secondary: #F4CE14;
+  --color-highlight: #EE9972;
+  --color-highlight-2: #FBDABB;
+  --color-white: #FFFFFF;
+  --color-black: #333333;
+  --color-light-gray: #EDEFEE;
+  --color-dark-gray: #2C2C2C;
+  --font-display: 'Markazi Text', serif;
+  --font-body: 'Karla', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-white);
+  color: var(--color-black);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
